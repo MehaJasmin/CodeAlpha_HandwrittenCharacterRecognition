@@ -44,7 +44,7 @@ MNIST Handwritten Digit Dataset
 ## Results
 The model was trained and evaluated using the MNIST dataset.
 
-Test Accuracy: Add your actual accuracy here.
+Test Accuracy: 98.90 %
 
 ## How to Run
 1. Open the Jupyter Notebook in Google Colab.
