@@ -17,7 +17,7 @@ Dense(128), Dropout(0.3), Dense(36, softmax)
 Adam optimiser, 10 epochs, batch size 64, 10% validation split
 
 ## Results
-Test accuracy: 95.45%
+Test accuracy: 95.42%
 
 Most common mistakes (actual → predicted):
 L → I (194), I → L (143), G → Q (94), Q → G (62), V → U (42)
